@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Founders - EUnion | Europe's Independent Cloud Platform</title>
+    <meta name="description" content="Join EUnion as a founder volunteer. Help build Europe's independent cloud platform and be part of the digital sovereignty movement.">
+    <meta name="keywords" content="EUnion founders, volunteer, Europe cloud, digital sovereignty, GDPR, open source">
+    <meta name="author" content="EUnion">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://eunion.cloud/founders.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eunion.cloud/founders.html">
+    <meta property="og:title" content="Join the Founders - EUnion">
+    <meta property="og:description" content="Help build Europe's independent cloud platform. Join the digital sovereignty movement.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="EUnion">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Join the Founders - EUnion">
+    <meta name="twitter:description" content="Help build Europe's independent cloud platform.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-founders {
+            background: linear-gradient(135deg, #003399 0%, #0055cc 100%);
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+        
+        .hero-founders h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .hero-founders .tagline {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .section-founders {
+            padding: 4rem 0;
+        }
+        
+        .section-founders.bg-light {
+            background: #f8f9fa;
+        }
+        
+        .section-founders.bg-primary {
+            background: #003399;
+            color: white;
+        }
+        
+        .section-title-founders {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title-founders h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-founders.bg-primary .section-title-founders h2 {
+            color: white;
+        }
+        
+        .founders-intro {
+            max-width: 900px;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        
+        .roles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .role-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .role-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        
+        .role-card h3 {
+            color: #003399;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .role-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .role-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .role-card li::before {
+            content: "•";
+            color: #003399;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .benefit-item {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .benefit-item h4 {
+            color: #FFCC00;
+            margin: 1rem 0;
+            font-size: 1.3rem;
+        }
+        
+        .benefit-item p {
+            color: rgba(255,255,255,0.9);
+            line-height: 1.6;
+        }
+        
+        .icon-large {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+        
+        .vision-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        .vision-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: #003399;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+        
+        .vision-values {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .vision-value {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            color: #003399;
+        }
+        
+        .apply-section {
+            background: #003399;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+        
+        .apply-section h2 {
+            margin-bottom: 2rem;
+        }
+        
+        .apply-steps {
+            max-width: 600px;
+            margin: 2rem auto;
+            text-align: left;
+        }
+        
+        .apply-step {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            background: #FFCC00;
+            color: #003399;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .faq-section {
+            padding: 5rem 0;
+            background: #f8f9fa;
+        }
+        
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-item h4 {
+            color: #003399;
+            margin-bottom: 0.5rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #FFCC00;
+            color: #003399;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            text-decoration: none;
+            margin-top: 2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .closing-section {
+            padding: 5rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, #003399 0%, #0055cc 100%);
+            color: white;
+        }
+        
+        .closing-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .closing-section p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-founders h1 {
+                font-size: 2rem;
+            }
+            
+            .roles-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .vision-values {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- EU Flag Bar -->
+    <div class="eu-flag-bar">
+        Made in Europe for Europeans 🇪🇺
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">E<span>Union</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="features.html">Features</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-toggle" id="navToggle" onclick="toggleNav()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-founders">
+        <div class="container">
+            <h1>🌟 Join the Founders of EUnion</h1>
+            <p class="tagline">Europe's Independent Cloud Platform</p>
+        </div>
+    </section>
+    
+    <!-- Why EUnion -->
+    <section class="section-founders bg-light">
+        <div class="container">
+            <div class="founders-intro">
+                <p>In an era where American tech giants control our data and Asian actors threaten our digital sovereignty, Europe needs its own, independent cloud platform.</p>
+                <p style="margin-top: 1rem;"><strong>EUnion is not just another cloud storage service.</strong> It's a movement for digital independence – built by Europeans, for Europeans, with respect for GDPR, rule of law, and democratic values.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Roles Section -->
+    <section class="section-founders">
+        <div class="container">
+            <div class="section-title-founders">
+                <h2>🤝 We're Looking for You</h2>
+                <p>We're seeking volunteers with diverse skills who want to contribute to creating something bigger than themselves. You don't need to be an expert – just engaged and willing to learn.</p>
+            </div>
+            
+            <div class="roles-grid">
+                <div class="role-card">
+                    <h3>💻 Development & Technology</h3>
+                    <ul>
+                        <li>Frontend developers (HTML/CSS/JavaScript)</li>
+                        <li>Backend developers (Node.js, Python, or similar)</li>
+                        <li>Cloud/DevOps engineers</li>
+                        <li>UX/UI designers</li>
+                        <li>Information security specialists</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h3>📢 Marketing & Communications</h3>
+                    <ul>
+                        <li>Content creators (blog, social media)</li>
+                        <li>PR and communications strategists</li>
+                        <li>Community managers</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h3>⚖️ Legal & Compliance</h3>
+                    <ul>
+                        <li>GDPR specialists</li>
+                        <li>Lawyers with IT law experience</li>
+                        <li>Compliance experts</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h3>💼 Business Development</h3>
+                    <ul>
+                        <li>Startup advisors</li>
+                        <li>Investment analysts</li>
+                        <li>Partnership managers</li>
+                    </ul>
+                </div>
+                
+                <div class="role-card">
+                    <h3>🎨 Design & Creative</h3>
+                    <ul>
+                        <li>Graphic designers</li>
+                        <li>Video producers</li>
+                        <li>Photographers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- What We Offer -->
+    <section class="section-founders bg-primary">
+        <div class="container">
+            <div class="section-title-founders">
+                <h2>🚀 What We Offer?</h2>
+                <p>This is not a regular job – it's a chance to be part of building something historic.</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="icon-large">🕐</span>
+                    <h4>Flexibility</h4>
+                    <p>Work when you want, where you want</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="icon-large">📚</span>
+                    <h4>Learning</h4>
+                    <p>Access to the latest technology and methods</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="icon-large">🤝</span>
+                    <h4>Network</h4>
+                    <p>Connect with Europeans who share your vision</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="icon-large">📄</span>
+                    <h4>References</h4>
+                    <p>A meaningful project for your CV</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <span class="icon-large">🏠</span>
+                    <h4>Community</h4>
+                    <p>Belonging to a movement for digital freedom</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 4rem; text-align: center;">
+                <h3 style="color: #FFCC00; margin-bottom: 2rem;">If the Project Succeeds:</h3>
+                <div class="benefits-grid" style="margin-top: 2rem;">
+                    <div class="benefit-item">
+                        <span class="icon-large">🏢</span>
+                        <h4>Co-ownership</h4>
+                        <p>Opportunity to become a shareholder in EUnion INC</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="icon-large">💰</span>
+                        <h4>Profit Sharing</h4>
+                        <p>Share of future profits</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="icon-large">🎯</span>
+                        <h4>Board Position</h4>
+                        <p>Opportunity to influence the company's direction</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="icon-large">💼</span>
+                        <h4>Employment</h4>
+                        <p>Priority hiring when we can pay salaries</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Vision Section -->
+    <section class="vision-section">
+        <div class="container">
+            <div class="section-title-founders">
+                <h2>🌍 Our Vision</h2>
+            </div>
+            <p class="vision-quote">"A Europe where citizens and businesses can store their data securely, without having to choose between usability and privacy."</p>
+            
+            <p style="font-size: 1.2rem; color: #666; margin-bottom: 2rem;">We believe in:</p>
+            
+            <div class="vision-values">
+                <div class="vision-value">
+                    <span>🔒</span> Data Integrity: Your data is yours, not ours
+                </div>
+                <div class="vision-value">
+                    <span>👁️</span> Transparency: Open source where possible
+                </div>
+                <div class="vision-value">
+                    <span>🗳️</span> Democracy: Users have influence over development
+                </div>
+                <div class="vision-value">
+                    <span>🌱</span> Sustainability: Green technology that respects the planet
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How to Apply -->
+    <section class="apply-section">
+        <div class="container">
+            <h2>📬 How to Apply</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Send a short email to <strong>info@linux-sverige.se</strong> with:</p>
+            
+            <div class="apply-steps">
+                <div class="apply-step">
+                    <span class="step-number">1</span>
+                    <div>
+                        <strong>Who you are</strong><br>
+                        A few lines about yourself
+                    </div>
+                </div>
+                <div class="apply-step">
+                    <span class="step-number">2</span>
+                    <div>
+                        <strong>What you can do</strong><br>
+                        Your skills and experience
+                    </div>
+                </div>
+                <div class="apply-step">
+                    <span class="step-number">3</span>
+                    <div>
+                        <strong>Why EUnion</strong><br>
+                        Why do you want to join?
+                    </div>
+                </div>
+                <div class="apply-step">
+                    <span class="step-number">4</span>
+                    <div>
+                        <strong>Time commitment</strong><br>
+                        How much time can you dedicate (e.g., 5h/week)?
+                    </div>
+                </div>
+            </div>
+            
+            <p style="margin-top: 2rem; opacity: 0.9;">We'll respond within 48 hours.</p>
+            
+            <a href="mailto:info@linux-sverige.se?subject=Join%20the%20Founders%20-%20EUnion" class="cta-button">Apply Now</a>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title-founders">
+                <h2>❓ Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>Do I need to be based in the EU?</h4>
+                    <p>No, but you should share our European values and be able to work within EU time zones.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>How long do I need to commit?</h4>
+                    <p>At least 3 months so we can plan. No upper limit.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>What happens if the project fails?</h4>
+                    <p>You'll still have gained experience, contacts, and references.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Can I quit whenever I want?</h4>
+                    <p>Yes, with two weeks' notice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Closing Section -->
+    <section class="closing-section">
+        <div class="container">
+            <h2>🎯 Together We Build Europe's Digital Future</h2>
+            <p>EUnion is more than a service – it's a statement. Proof that Europeans can create competitive alternatives to American and Asian giants.</p>
+            <p><strong>We need you to make this a reality.</strong></p>
+            <a href="mailto:info@linux-sverige.se?subject=Join%20the%20Founders%20-%20EUnion" class="cta-button">Join the Founders</a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer style="background: #1a1a2e; color: white; padding: 3rem 0; text-align: center;">
+        <div class="container">
+            <p style="font-size: 1.5rem; margin-bottom: 1rem;">E<span style="color: #FFCC00;">Union</span></p>
+            <p style="opacity: 0.7;">Your Data, Your Union 🇪🇺</p>
+            <p style="opacity: 0.5; margin-top: 2rem; font-size: 0.9rem;">© 2026 EUnion. Made in Europe for Europeans.</p>
+        </div>
+    </footer>
+    
+    <script>
+        function toggleNav() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
