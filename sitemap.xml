@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://eunion.cloud/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://eunion.cloud/features.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://eunion.cloud/pricing.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://eunion.cloud/register.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://eunion.cloud/about.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://eunion.cloud/contact.html</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://eunion.cloud/data-processing.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://eunion.cloud/terms-of-service.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+</urlset>

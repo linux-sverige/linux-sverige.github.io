@@ -121,27 +121,34 @@
                     <div class="icon">💬</div>
                     <h3>Support</h3>
                     <p>Need help with your account or have technical questions?</p>
-                    <a href="mailto:info@linux-sverige.se" class="btn btn-primary">Contact Support</a>
+                    <a href="mailto:info@eunion.cloud" class="btn btn-primary">Contact Support</a>
                 </div>
                 
                 <div class="contact-card">
                     <div class="icon">💼</div>
                     <h3>Sales</h3>
                     <p>Questions about pricing, enterprise plans, or migration?</p>
-                    <a href="mailto:info@linux-sverige.se" class="btn btn-primary">Contact Sales</a>
+                    <a href="mailto:info@eunion.cloud" class="btn btn-primary">Contact Sales</a>
                 </div>
                 
                 <div class="contact-card">
                     <div class="icon">✉️</div>
                     <h3>General</h3>
                     <p>Partnerships, press, or other inquiries?</p>
-                    <a href="mailto:info@linux-sverige.se" class="btn btn-primary">Email Us</a>
+                    <a href="mailto:info@eunion.cloud" class="btn btn-primary">Email Us</a>
                 </div>
             </div>
         </div>
     </section>
     
     <!-- Contact Form & Info -->
+    <section class="section bg-light" id="contact-section">
+        <div class="container" style="max-width:800px;">
+            <div id="sentBanner" style="display:none; background:#d4edda; border:1px solid #c3e6cb; color:#155724; padding:1.25rem 1.5rem; border-radius:8px; margin-bottom:1.5rem;">
+                <strong>Thank you!</strong> Your message has been sent. We will get back to you within 24 hours.
+            </div>
+        </div>
+    </section>
     <section class="section bg-light">
         <div class="container">
             <div class="contact-grid">
@@ -149,7 +156,10 @@
                 <div class="card">
                     <h3 style="color: #003399; margin-bottom: 1.5rem;">Send us a Message</h3>
                     
-                    <form action="#" method="POST" id="contactForm">
+                    <form action="https://www.cvbc.es/eunion-contact.php" method="POST" id="contactForm">
+                        <div style="position:absolute;left:-5000px;" aria-hidden="true">
+                            <input type="text" name="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <div class="form-group">
                             <label class="form-label" for="name">Your Name *</label>
                             <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
@@ -185,7 +195,7 @@
                         <div class="form-group">
                             <label style="display: flex; align-items: flex-start; gap: 0.5rem; cursor: pointer;">
                                 <input type="checkbox" name="privacy" required style="margin-top: 0.25rem;">
-                                <span style="font-size: 0.9rem; color: #666;">I agree to the processing of my personal data according to the <a href="#">Privacy Policy</a>. *</span>
+                                <span style="font-size: 0.9rem; color: #666;">I agree to the processing of my personal data according to the <a href="https://www.cvbc.es/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>. *</span>
                             </label>
                         </div>
                         
@@ -202,7 +212,7 @@
                             <div class="icon">📧</div>
                             <div>
                                 <strong>Email</strong><br>
-                                <a href="mailto:info@linux-sverige.se">info@linux-sverige.se</a>
+                                <a href="mailto:info@eunion.cloud">info@eunion.cloud</a>
                             </div>
                         </li>
                         
@@ -210,7 +220,7 @@
                             <div class="icon">💼</div>
                             <div>
                                 <strong>Sales</strong><br>
-                                <a href="mailto:info@linux-sverige.se">info@linux-sverige.se</a>
+                                <a href="mailto:info@eunion.cloud">info@eunion.cloud</a>
                             </div>
                         </li>
                         
@@ -218,7 +228,7 @@
                             <div class="icon">🛟</div>
                             <div>
                                 <strong>Support</strong><br>
-                                <a href="mailto:info@linux-sverige.se" target="_blank">Help Center</a>
+                                <a href="mailto:info@eunion.cloud" target="_blank">Help Center</a>
                             </div>
                         </li>
                         
@@ -289,7 +299,7 @@
                     <ul>
                         <li><a href="features.html">Email &amp; Calendar</a></li>
                         <li><a href="features.html">File Storage</a></li>
-                        <li><a href="features.html">Chat &amp; Video</a></li>
+                        <li><a href="features.html">Chat &amp; Files</a></li>
                         <li><a href="features.html">Collaboration</a></li>
                     </ul>
                 </div>
@@ -303,21 +313,20 @@
                 <div class="footer-section">
                     <h4>Resources</h4>
                     <ul>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="mailto:info@linux-sverige.se">Help Center</a></li>
+                        <li><a href="mailto:info@eunion.cloud">Help Center</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Legal</h4>
                     <ul>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="https://www.cvbc.es/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
                         <li><a href="terms-of-service.html">Terms of Service</a></li>
-                        <li><a href="#">Data Processing</a></li>
+                        <li><a href="data-processing.html">Data Processing</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>🇪🇺 Made with pride in Europe · EUnion · <a href="mailto:info@linux-sverige.se">info@linux-sverige.se</a></p>
+                <p>🇪🇺 Made with pride in Europe · EUnion · <a href="mailto:info@eunion.cloud">info@eunion.cloud</a></p>
                 <p style="margin-top: 0.5rem; opacity: 0.7;">Your Data, Your Union</p>
             </div>
         </div>
@@ -337,11 +346,11 @@
             }
         });
         
-        // Form submission handler
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Thank you for your message! We will get back to you within 24 hours.\n\nNote: This is a demo form. In production, this would send your message to our team.');
-        });
+        // Show thank-you banner after successful redirect
+        if (new URLSearchParams(window.location.search).get('sent') === '1') {
+            var b = document.getElementById('sentBanner');
+            if (b) { b.style.display = 'block'; b.scrollIntoView({behavior: 'smooth', block: 'center'}); }
+        }
     </script>
 <!-- FreeScout BEGIN -->
 <script>var FreeScoutW={s:{"color":"#003399","position":"br","show_categories":"1","id":1396014769}};(function(d,e,s){if(d.getElementById("freescout-w"))return;a=d.createElement(e);m=d.getElementsByTagName(e)[0];a.async=1;a.id="freescout-w";a.src=s;m.parentNode.insertBefore(a, m)})(document,"script","https://support.snozze.email/modules/knowledgebase/js/widget.js?v=6831");</script>
